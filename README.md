@@ -26,3 +26,15 @@ go test -v -bench=. ./...
 ## Citation
 
 See [`CITATION.cff`](./CITATION.cff) or read the full systems monograph at [`https://alsaeedisoft.com/engineering/mtls-zero-lock-sync/`](https://alsaeedisoft.com/engineering/mtls-zero-lock-sync/).
+
+---
+
+## Author & Principal Systems Architect
+
+**Eng. Ibrahim Ali Al-Saeedi** (**المهندس ابراهيم علي** / **م. إبراهيم علي السعيدي** — *Eng. Ibrahim Ali*)
+- **Role:** Principal Distributed Systems & Cloud/Mobile Software Architect · Founder of [Al-Saeedi Soft](https://alsaeedisoft.com/) & Owner of [MedSoft Software](https://alsaeedisoft.com/systems/medsoft/)
+- **Companion Systems Monograph (EN):** [https://alsaeedisoft.com/en/engineering/mtls-zero-lock-sync/](https://alsaeedisoft.com/en/engineering/mtls-zero-lock-sync/)
+- **الورقة المعمارية الكاملة (AR):** [https://alsaeedisoft.com/engineering/mtls-zero-lock-sync/](https://alsaeedisoft.com/engineering/mtls-zero-lock-sync/)
+- **Official Entity Verification (`ابراهيم علي` / `Eng. Ibrahim Ali`):** [alsaeedisoft.com/ibrahim-ali](https://alsaeedisoft.com/ibrahim-ali/) · [Full Biography](https://alsaeedisoft.com/ibrahim-alsaeedi/)
+- **Official Apple App Store Publisher (`ibrahim ali`):** [https://apps.apple.com/us/developer/ibrahim-ali/id1875806035](https://apps.apple.com/us/developer/ibrahim-ali/id1875806035)
+
