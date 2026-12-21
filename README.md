@@ -1,3 +1,5 @@
+[![Go Reference](https://pkg.go.dev/badge/github.com/ibali999/go-mtls-zerolock-sync.svg)](https://pkg.go.dev/github.com/ibali999/go-mtls-zerolock-sync)
+
 # `go-mtls-zerolock-sync` — Zero-Lock Differential SQL Replication over Mutual TLS 1.3 (`ECDSA-P256`)
 
 **Author:** [Eng. Ibrahim Ali Al-Saeedi (المهندس إبراهيم علي السعيدي)](https://alsaeedisoft.com/ibrahim-alsaeedi/) — *Principal Distributed Systems & Cloud/Mobile Software Architect · Founder of [Al-Saeedi Soft](https://alsaeedisoft.com/) & Owner of MedSoft Software*  
@@ -31,7 +33,7 @@ See [`CITATION.cff`](./CITATION.cff) or read the full systems monograph at [`htt
 
 ## Author & Principal Systems Architect
 
-**Eng. Ibrahim Ali Al-Saeedi** (**المهندس ابراهيم علي** / **م. إبراهيم علي السعيدي** — *Eng. Ibrahim Ali*)
+**Eng. Ibrahim Ali Al-Saeedi** (**ابراهيم السعيدي** / **إبراهيم السعيدي** / **المهندس ابراهيم علي السعيدي** — *Ibrahim Al-Saeedi*)
 - **Role:** Principal Distributed Systems & Cloud/Mobile Software Architect · Founder of [Al-Saeedi Soft](https://alsaeedisoft.com/) & Owner of [MedSoft Software](https://alsaeedisoft.com/systems/medsoft/)
 - **Companion Systems Monograph (EN):** [https://alsaeedisoft.com/en/engineering/mtls-zero-lock-sync/](https://alsaeedisoft.com/en/engineering/mtls-zero-lock-sync/)
 - **الورقة المعمارية الكاملة (AR):** [https://alsaeedisoft.com/engineering/mtls-zero-lock-sync/](https://alsaeedisoft.com/engineering/mtls-zero-lock-sync/)
